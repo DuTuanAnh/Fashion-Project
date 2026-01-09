@@ -55,6 +55,11 @@ export class AppMenu {
                         routerLink: ['/landing']
                     },
                     {
+                        label: 'Category',
+                        icon: 'pi pi-fw pi-tags',
+                        routerLink: ['/pages/category']
+                    },
+                    {
                         label: 'Auth',
                         icon: 'pi pi-fw pi-user',
                         items: [
@@ -80,6 +85,7 @@ export class AppMenu {
                         icon: 'pi pi-fw pi-pencil',
                         routerLink: ['/pages/crud']
                     },
+                    
                     {
                         label: 'Not Found',
                         icon: 'pi pi-fw pi-exclamation-circle',
